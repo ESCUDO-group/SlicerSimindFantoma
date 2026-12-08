@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SimindFantoma: Zubal-style voxel phantoms for SIMIND from a patient CT (3D Slicer module)"
+version: 0.2.0
+authors:
+  - family-names: Illanes
+    given-names: Luis Hector
+    orcid: "https://orcid.org/0000-0003-1432-7752"
+  - family-names: Chain
+    given-names: Cecilia Yamil
+    orcid: "https://orcid.org/0000-0002-8234-0556"
+license: MIT
+repository-code: "https://github.com/ESCUDO-group/slicer-simind-phantom"
+keywords: [SIMIND, Monte Carlo, voxel phantom, 3D Slicer, TotalSegmentator, nuclear medicine, dosimetry]
