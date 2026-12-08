@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS / Windows
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+
+# Local outputs and data (never publish patient data)
+*.nii
+*.nii.gz
+*.nrrd
+*.dcm
+*.mrb
+*.zip
