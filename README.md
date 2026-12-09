@@ -1,5 +1,7 @@
 # SimindFantoma — Zubal-style voxel phantoms for SIMIND from a patient CT
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990446.svg)](https://doi.org/10.5281/zenodo.24990446)
+
 A 3D Slicer scripted module that builds an 8-bit, Zubal-style voxelized phantom for the
 [SIMIND](https://www.msf.lu.se/en/research/simind-monte-carlo-program) Monte Carlo program
 from a patient CT and a reviewed segmentation (for example, one made with TotalSegmentator).
@@ -111,7 +113,14 @@ All voxels that are not segmented get code 0 (outside the phantom), including th
 
 ## How to cite
 
-Please cite the repository release (the DOI will be added here after the first Zenodo release).
+Please cite the archived release on Zenodo.
+
+- This version (v0.2.0): <https://doi.org/10.5281/zenodo.24990447>
+- All versions (always resolves to the latest): <https://doi.org/10.5281/zenodo.24990446>
+
+> Illanes, L. H., & Chain, C. Y. (2026). *SimindFantoma: Zubal-style voxel phantoms for SIMIND from a patient CT (3D Slicer module)* (Version v0.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24990447
+
+GitHub's *Cite this repository* button uses `CITATION.cff`.
 
 ---
 
@@ -141,6 +150,8 @@ Agregue una fila por segmento (nombre exacto, código del `.zub` u `omitir`, pri
 carpeta de salida queda `<nombre>_filas_faltantes.csv` con las filas listas para completar.
 También puede marcar *Omitir segmentos que no figuran en la tabla* (desactivado por defecto):
 no se pintan, quedan en 0 y se informan en el resumen y en `_datos.json`.
+
+**Cómo citar:** DOI de todas las versiones: https://doi.org/10.5281/zenodo.24990446 (la versión v0.2.0: https://doi.org/10.5281/zenodo.24990447).
 
 Desarrollado por el grupo ESCUDO (Estudios por Simulación para CUantificación y DOsimetría),
 Facultad de Ciencias Exactas, UNLP, para los cursos de posgrado de Dosimetría Interna.
