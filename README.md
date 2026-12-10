@@ -35,6 +35,9 @@ Output files (written next to each other, never overwriting existing files):
 
 ## Installation
 
+*From the Extensions Manager (once the extension is accepted in the Slicer catalog):* search for
+**SimindFantoma** and install it. Otherwise, install it manually:
+
 1. Install 3D Slicer and, for the segmentation, the *TotalSegmentator* extension.
 2. Download this repository (or the release zip) and unzip it.
 3. In Slicer: `Edit > Application Settings > Modules > Additional module paths`, add the
@@ -44,8 +47,9 @@ Output files (written next to each other, never overwriting existing files):
 ## Use
 
 1. Load the CT and the (reviewed) segmentation.
-2. Select the CT and the segmentation; choose `phantom_corregido.zub` and
-   `tabla_slicer_zubal_v3.csv` (both included), an output folder and a name.
+2. Select the CT and the segmentation. The bundled `phantom_corregido.zub` and
+   `tabla_slicer_zubal_v3.csv` (in `SimindFantoma/Resources/`) are proposed by default;
+   you can choose your own instead. Then choose an output folder and a name.
 3. Click **1. Revisar la asignación**, read the summary, then **2. Generar el fantoma**.
 
 Segmentation made with the TotalSegmentator extension (task `total`), then open the module
@@ -103,11 +107,21 @@ The module stops and lists every segment that has no row. You have two options:
 
 All voxels that are not segmented get code 0 (outside the phantom), including those inside the body.
 
+## Modules
+
+- **SIMIND Fantoma** (category *Nuclear Medicine*): builds the voxel phantom (`.dat` + `.zub`)
+  from a CT and a segmentation, with a review step and a per-code report.
+
+## License
+
+MIT (see `LICENSE`). Third-party data are covered in *Credits and data* below.
+
 ## Credits and data
 
 - `phantom_corregido.zub` is a corrected version of the Section 1 code table distributed with
   SIMIND (M. Ljungberg, Lund University), which is based on the Zubal voxel phantom
-  (I. G. Zubal et al.). Please cite SIMIND and the Zubal phantom accordingly.
+  (I. G. Zubal et al.). It is redistributed within this extension with the permission of
+  M. Ljungberg. Please cite SIMIND and the Zubal phantom accordingly.
 - The code of this module is released under the MIT license (see `LICENSE`). The license does
   not apply to third-party data such as the `.zub` table.
 
@@ -136,8 +150,8 @@ desarrollo. Uso docente y de investigación, no clínico. Revise siempre el fant
 agregue la carpeta `SimindFantoma` (la que contiene `SimindFantoma.py`) y reinicie Slicer.
 El módulo aparece como **SIMIND Fantoma**, categoría *Nuclear Medicine*.
 
-**Uso:** elija la CT, la segmentación, el `.zub`, la tabla CSV (incluidos en esta carpeta),
-la carpeta de salida y un nombre; pulse **1. Revisar la asignación** y luego
+**Uso:** elija la CT y la segmentación; el `.zub` y la tabla CSV incluidos (en
+`SimindFantoma/Resources/`) se proponen por defecto. Elija la carpeta de salida y un nombre; pulse **1. Revisar la asignación** y luego
 **2. Generar el fantoma**. No se sobrescriben archivos existentes. Capturas de pantalla: ver la sección *Use* más arriba. Las filas de la tabla con
 estado `revisar` son decisiones provisorias. Los vóxeles sin segmentar quedan con código 0.
 
@@ -150,6 +164,11 @@ Agregue una fila por segmento (nombre exacto, código del `.zub` u `omitir`, pri
 carpeta de salida queda `<nombre>_filas_faltantes.csv` con las filas listas para completar.
 También puede marcar *Omitir segmentos que no figuran en la tabla* (desactivado por defecto):
 no se pintan, quedan en 0 y se informan en el resumen y en `_datos.json`.
+
+**Créditos:** `phantom_corregido.zub` es una versión corregida de la tabla de códigos de la
+Sección 1 distribuida con SIMIND (M. Ljungberg, Universidad de Lund), basada en el fantoma
+voxelizado de Zubal (I. G. Zubal et al.). Se redistribuye dentro de esta extensión con
+autorización de M. Ljungberg. Cite SIMIND y el fantoma de Zubal según corresponda.
 
 **Cómo citar:** DOI de todas las versiones: https://doi.org/10.5281/zenodo.24990446 (la versión v0.2.0: https://doi.org/10.5281/zenodo.24990447).
 

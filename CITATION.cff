@@ -10,5 +10,5 @@ authors:
     given-names: Cecilia Yamil
     orcid: "https://orcid.org/0000-0002-8234-0556"
 license: MIT
-repository-code: "https://github.com/ESCUDO-group/slicer-simind-phantom"
+repository-code: "https://github.com/ESCUDO-group/SlicerSimindFantoma"
 keywords: [SIMIND, Monte Carlo, voxel phantom, 3D Slicer, TotalSegmentator, nuclear medicine, dosimetry]

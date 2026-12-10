@@ -43,6 +43,12 @@ class SimindFantomaWidget(ScriptedLoadableModuleWidget):
         self.segmentacion = self._selector(["vtkMRMLSegmentationNode"])
         self.zub = self._ruta(["SIMIND (*.zub)"])
         self.tabla = self._ruta(["Tabla (*.csv)"])
+        # Tablas incluidas con el módulo (Resources/), propuestas por defecto
+        for control, archivo in ((self.zub, "phantom_corregido.zub"),
+                                 (self.tabla, "tabla_slicer_zubal_v3.csv")):
+            ruta = self.resourcePath(archivo)
+            if os.path.isfile(ruta):
+                control.currentPath = ruta
         self.carpeta = ctk.ctkDirectoryButton()
         self.nombre = qt.QLineEdit("fantoma_paciente")
         for etiqueta, control in (("CT", self.ct), ("Segmentación", self.segmentacion),
