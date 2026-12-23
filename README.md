@@ -6,8 +6,9 @@ A 3D Slicer scripted module that builds an 8-bit, Zubal-style voxelized phantom 
 [SIMIND](https://www.msf.lu.se/en/research/simind-monte-carlo-program) Monte Carlo program
 from a patient CT and a reviewed segmentation (for example, one made with TotalSegmentator).
 
-**Status: version 0.2, first public release.** It generates the single-file phantom
-(`.dat` + `.zub`). Separate density and activity maps (`.dmi` / `.smi`) are in development.
+**Status: version 0.3.** The extension has two modules. **SIMIND Fantoma** (0.2) generates the
+single-file phantom (`.dat` + `.zub`). **SIMIND dos archivos** (0.4) generates separate density
+and activity maps (`.dmi` / `.smi`), see [`docs/SimindDosArchivos.md`](docs/SimindDosArchivos.md).
 For teaching and research only; not for clinical use. The generated phantom should always be
 checked visually before use (the module says so in its own report).
 
@@ -111,6 +112,11 @@ All voxels that are not segmented get code 0 (outside the phantom), including th
 
 - **SIMIND Fantoma** (category *Nuclear Medicine*): builds the voxel phantom (`.dat` + `.zub`)
   from a CT and a segmentation, with a review step and a per-code report.
+- **SIMIND dos archivos** (category *Nuclear Medicine*): builds the density map (`.dmi`) and the
+  source map (`.smi`), both 16-bit, on the native grid of the CT. The activity of each structure
+  is set in a table (relative or absolute, several units); the `.smi` can be regenerated with
+  another activity distribution without recomputing the `.dmi`. Details, parameters for SIMIND
+  and the validation done: [`docs/SimindDosArchivos.md`](docs/SimindDosArchivos.md).
 
 ## License
 

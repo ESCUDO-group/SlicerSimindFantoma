@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "SimindFantoma: Zubal-style voxel phantoms for SIMIND from a patient CT (3D Slicer module)"
-version: 0.2.0
+version: 0.3.0
 authors:
   - family-names: Illanes
     given-names: Luis Hector
